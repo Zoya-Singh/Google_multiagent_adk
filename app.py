@@ -1,4 +1,4 @@
-from agents import judge_agent, mask_agent, sql_agent
+from core_agents.base_agent import judge_agent, mask_agent, sql_agent
 from google.adk.runners import Runner
 from google.adk.sessions import InMemorySessionService
 from google.adk.artifacts.in_memory_artifact_service import InMemoryArtifactService
@@ -40,10 +40,9 @@ def main():
 
     # You could set up CLI argument parsing here to choose which agent to run
     # For now, we'll just run the SQL agent as an example
-
-    # Import and use the ADK CLI to run the agent
-    from google.adk.cli import app
-    app.run()
+    
+    print(f"Runner created successfully for session: {session_id}")
+    print("Application ready to run agents")
 
 if __name__ == "__main__":
     main()

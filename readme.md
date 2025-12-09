@@ -1,4 +1,4 @@
-# A2A_ADK_MCP: Multi-Agent Systems with Google's Agent Development Kit + A2A + MCP 🤖🌐
+# A2A_ADK_MCP: Multi-Agent Systems with Google's Agent Development Kit + A2A + MCP
 
 ![GitHub Repo Size](https://img.shields.io/github/repo-size/Roji-val/A2A_ADK_MCP)
 ![GitHub Issues](https://img.shields.io/github/issues/Roji-val/A2A_ADK_MCP)

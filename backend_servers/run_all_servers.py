@@ -17,10 +17,11 @@ if project_root not in sys.path:
     sys.path.insert(0, project_root)
 
 # Import your agent calling functions
-from clients.query_MCP_ADK_A2A import call_judge_agent, call_mask_agent, call_sql_agent
+# from service_clients.query_service import call_judge_agent, call_mask_agent, call_sql_agent
 
 # Import A2A server creation functions
-from servers.a2a_servers import create_judge_server, create_mask_server, create_sql_server
+# from backend_servers.a2a_server_core import create_judge_server, create_mask_server, create_sql_server
+# NOTE: These functions need to be implemented
 
 # Set up logging
 logging.basicConfig(level=logging.INFO)

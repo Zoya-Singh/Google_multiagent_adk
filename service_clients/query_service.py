@@ -21,8 +21,9 @@ from google.auth.transport.requests import Request
 from google.auth import default
 from typing import Union
 from google.cloud import dlp_v2
-from clients.a2a_client import call_a2a_agent
-from servers.server_mcp import query_data, toolkit
+# from service_clients.a2a_service import call_a2a_agent
+# from backend_servers.mcp_server_core import query_data, toolkit
+# NOTE: These modules need to be implemented
 from google.adk.agents import LlmAgent
 from google.adk.sessions import InMemorySessionService
 from google.adk.runners import Runner
@@ -33,7 +34,7 @@ from google.adk.tools.function_tool import FunctionTool
 import uuid
 from google.adk.tools import FunctionTool
 import re
-from agents.mcp_agent import run_mcp_agent
+# from core_agents.mcp_module import run_mcp_agent
 
 def get_secret(project_id: str, secret_id: str, version_id: str = "1") -> str:
     client = secretmanager.SecretManagerServiceClient()
